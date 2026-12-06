@@ -1,6 +1,8 @@
 # Hot Take
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/hrtboxing1-gif/hot-take-20261206/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/hrtboxing1-gif/hot-take-20261206/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
 
