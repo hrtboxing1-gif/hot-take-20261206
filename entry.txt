@@ -1,0 +1,1 @@
+AI coding agents didn't replace junior developers — they exposed that most senior code reviews were never actually reading the code.
