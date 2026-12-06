@@ -34,6 +34,12 @@ def validate(take):
         )
     if "\n" in text:
         raise ValueError("entry must be a single line")
+    if any(ord(ch) < 0x20 for ch in text):
+        raise ValueError("entry contains control characters")
+    if not text.endswith("."):
+        raise ValueError("entry must be one sentence ending in a full stop")
+    if text.count(".") != 1:
+        raise ValueError("entry must be a single sentence, not several")
     lowered = text.lower()
     for word in REQUIRED_WORDS:
         if word not in lowered:
